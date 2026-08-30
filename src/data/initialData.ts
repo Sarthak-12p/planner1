@@ -16,7 +16,6 @@ import type {
   Achievement,
   Activity,
   EngineeringInsight,
-  WeeklyReview,
   AppNotification
 } from '../types';
 

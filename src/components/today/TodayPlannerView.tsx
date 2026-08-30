@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { CalendarDays, Clock, Play, Plus, Sparkles, CheckCircle2, RotateCcw, AlertCircle } from 'lucide-react';
+import { Play, Plus, Sparkles, CheckCircle2 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { Badge } from '../common/Badge';
 
 export const TodayPlannerView: React.FC = () => {
-  const { timeBlocks, toggleTimeBlock, addTimeBlock, setFocusModeOpen, runPlanMyDay, tasks } = useApp();
+  const { timeBlocks, toggleTimeBlock, addTimeBlock, setFocusModeOpen, runPlanMyDay } = useApp();
 
   const [newTitle, setNewTitle] = useState('');
   const [startTime, setStartTime] = useState('14:00');

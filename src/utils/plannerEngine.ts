@@ -1,4 +1,4 @@
-import type { Task, TimeBlock, CategoryType } from '../types';
+import type { Task, TimeBlock } from '../types';
 
 export interface PlannedScheduleRecommendation {
   recommendedTasks: Task[];
@@ -7,9 +7,9 @@ export interface PlannedScheduleRecommendation {
 
 export function generateSmartDailyPlan(
   tasks: Task[],
-  existingTimeBlocks: TimeBlock[],
-  startTime: string = '08:00',
-  endTime: string = '20:00'
+  _existingTimeBlocks: TimeBlock[] = [],
+  _startTime: string = '08:00',
+  _endTime: string = '20:00'
 ): PlannedScheduleRecommendation {
   // 1. Filter unfinished tasks
   const openTasks = tasks.filter(t => !t.completed);

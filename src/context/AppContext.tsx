@@ -2,7 +2,7 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 import type {
   Task, TimeBlock, Project, DSAProblem, DSAPattern, Roadmap, Skill, Resource, Note,
   Semester, CollegeAssignment, CollegeExam, CareerGoal, InternshipApplication,
-  Achievement, Activity, EngineeringInsight, AppNotification, DSAConfidence, DSAStatus
+  Achievement, Activity, EngineeringInsight, AppNotification
 } from '../types';
 import {
   initialTasks, initialTimeBlocks, initialProjects, initialDSAProblems, initialDSAPatterns,

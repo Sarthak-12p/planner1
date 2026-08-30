@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Map, CheckCircle, Clock, BookOpen, ChevronRight, Layers, Sparkles } from 'lucide-react';
+import { Map, CheckCircle, Clock } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { ProgressBar } from '../common/ProgressBar';
 
 export const RoadmapsView: React.FC = () => {
-  const { roadmaps, resources } = useApp();
+  const { roadmaps } = useApp();
   const [selectedRoadmapId, setSelectedRoadmapId] = useState<string>(roadmaps[0]?.id || '');
 
   const currentRoadmap = roadmaps.find(r => r.id === selectedRoadmapId) || roadmaps[0];

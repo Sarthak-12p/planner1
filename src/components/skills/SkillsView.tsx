@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { GitGraph, ArrowRight, Award, Zap, Sparkles, BookOpen, GraduationCap } from 'lucide-react';
+import { GitGraph, Zap, GraduationCap } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { ProgressBar } from '../common/ProgressBar';
 import { Badge } from '../common/Badge';
 
 export const SkillsView: React.FC = () => {
-  const { skills, semesters } = useApp();
+  const { skills } = useApp();
   const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
 
   const categories = ['ALL', 'Programming', 'Algorithms', 'Systems', 'AI / ML'];
